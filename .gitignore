@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.agents/
+backup_phase1/
+resumes/
+Priya_Verma_Resume.pdf
+candidate_results.csv
+app_backup.py
+tempCodeRunnerFile.py
+.env
+venv/
+.venv/
