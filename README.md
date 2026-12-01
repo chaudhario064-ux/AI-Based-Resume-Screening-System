@@ -1,264 +1,173 @@
-\# AI-Based Resume Screening \& Candidate Analysis System
+# AI-Based Resume Screening & Candidate Analysis System
 
+An intelligent resume screening application developed using Python, Machine Learning and Streamlit. The system helps recruiters analyze candidate resumes, identify relevant skills, compare profiles with job requirements and generate suitability recommendations.
 
+## Project Information
 
-\## 1. Project Overview
-
-
-
-This is a Python-based application that automates the initial resume screening process. It analyzes candidate resumes and compares them with job requirements.
-
-
-
-The system helps recruiters identify suitable candidates through skill matching, job description similarity, machine learning classification and candidate suitability scoring.
-
-
-
-\## 2. Technologies Used
-
-
-
-\- Python
-
-\- Streamlit
-
-\- Pandas
-
-\- NumPy
-
-\- Scikit-learn
-
-\- TF-IDF
-
-\- Naive Bayes
-
-\- Random Forest
-
-\- PyPDF2
-
-\- Matplotlib
-
-\- Natural Language Processing (NLP)
-
-
-
-\## 3. Main Features
-
-
-
-\- Upload multiple PDF resumes.
-
-\- Extract candidate name, email, phone, education and experience.
-
-\- Identify technical skills.
-
-\- Match skills with job requirements.
-
-\- Calculate Job Description similarity.
-
-\- Generate candidate suitability scores.
-
-\- Provide automated recommendations.
-
-\- Predict job categories using machine learning.
-
-\- Extract important keywords.
-
-\- Perform NLP text processing.
-
-\- Clean candidate data.
-
-\- Display candidate rankings and analytics.
-
-\- Evaluate machine learning models.
-
-\- Generate candidate reports.
-
-\- Download results in CSV format.
-
-
-
-\## 4. Project Modules
-
-
-
-| File | Description |
-
+| Detail | Information |
 |---|---|
+| Project Name | AI-Based Resume Screening System |
+| Developer | Om Lomesh Chaudhari |
+| Institute | Matoshri College of Engineering and Research Centre, Nashik |
+| Internship Organization | Sparkiit EdTech LLP |
+| Development Period | November – December 2026 |
+| Application | Streamlit Web Application |
 
-| app.py | Main Streamlit application |
+## Project Overview
 
-| resume\_parser.py | Extracts candidate information |
+The purpose of this project is to simplify the initial resume screening process through automated resume analysis and candidate evaluation.
 
-| resume\_classifier.py | Compares classification models |
+The application extracts information from PDF resumes, identifies relevant skills, compares candidate profiles against job requirements and calculates suitability scores. It also provides machine learning-based job role predictions and an interactive recruitment dashboard.
 
-| text\_classifier.py | Performs text classification |
+## Key Features
 
-| random\_forest\_model.py | Random Forest model |
+- PDF Resume Upload and Text Extraction
+- Candidate Profile Extraction
+- Skills Identification and Matching
+- Missing Skills Detection
+- Job Description Matching
+- Candidate Suitability Score Calculation
+- Candidate Ranking and Recommendations
+- Machine Learning-Based Job Role Classification
+- Naive Bayes and Random Forest Model Comparison
+- NLP-Based Text Processing
+- Candidate Analytics and Visual Reports
+- CSV Report Download
+- Interactive Streamlit Dashboard
 
-| evaluation\_module.py | Evaluates ML models |
+## Dashboard Screenshots
 
-| model\_evaluation.py | Model evaluation utilities |
+### 1. Overview
+![Overview Dashboard](screenshots/overview.jpg.png)
 
-| model\_comparison.py | Compares models |
+### 2. Resume Analysis
+![Resume Analysis](screenshots/resume_analysis.jpg.png)
 
-| jd\_matcher.py | Matches resumes with job descriptions |
+### 3. Candidate Management
+![Candidate Management](screenshots/candiate_management.jpg.png)
 
-| scoring.py | Calculates suitability scores |
+### 4. Analytics
+![Analytics Dashboard](screenshots/analytics.jpg.png)
 
-| recommendation.py | Generates recommendations |
+### 5. Model Evaluation
+![Model Evaluation](screenshots/model%20evaluation.jpg.png)
 
-| skills.py | Manages required skills |
+### 6. Reports
+![Reports Dashboard](screenshots/reports.jpg.png)
 
-| keyword\_extractor.py | Extracts keywords |
+### 7. Job Configuration
+![Job Configuration](screenshots/job_configuration.jpg.png)
 
-| nlp\_processor.py | Processes resume text |
+## Technologies Used
 
-| data\_processor.py | Cleans candidate data |
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| Streamlit | Web application interface |
+| Pandas | Data processing |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine Learning |
+| PyPDF2 | PDF text extraction |
+| Matplotlib | Data visualization |
 
-| confusion\_matrix.py | Displays confusion matrix |
+## Machine Learning Models
 
-| analyze\_resume.py | Resume analysis script |
+The project uses two classification approaches:
 
+1. Naive Bayes
+2. Random Forest
 
+These models are used to predict candidate job-role categories based on resume text.
 
-\## 5. How to Install and Run
+**Evaluation Note:** The current model evaluation uses a small manually prepared dataset. The reported accuracy should be treated as an initial experimental result, not as evidence of production-level performance.
 
+## Project Structure
 
-
-1\. Install Python 3.10 or later.
-
-2\. Open the project folder in VS Code.
-
-3\. Create a virtual environment:
-
-
-
-```bash
-
-python -m venv venv
-
+```text
+AI-Based-Resume-Screening-System/
+│
+├── app.py
+├── analyze_resume.py
+├── resume_parser.py
+├── resume_classifier.py
+├── random_forest_model.py
+├── evaluation_module.py
+├── model_evaluation.py
+├── model_comparison.py
+├── jd_matcher.py
+├── nlp_processor.py
+├── data_processor.py
+├── keyword_extractor.py
+├── recommendation.py
+├── scoring.py
+├── skills.py
+├── requirements.txt
+├── README.md
+│
+├── screenshots/
+│   ├── overview.jpg.png
+│   ├── resume_analysis.jpg.png
+│   ├── candiate_management.jpg.png
+│   ├── analytics.jpg.png
+│   ├── model evaluation.jpg.png
+│   ├── reports.jpg.png
+│   └── job_configuration.jpg.png
+│
+└── test_*.py
 ```
 
+## Installation and Setup
 
-
-4\. Activate the environment in PowerShell:
-
-
-
-```powershell
-
-.\\venv\\Scripts\\Activate.ps1
-
-```
-
-
-
-5\. Install dependencies:
-
-
+### 1. Clone the Repository
 
 ```bash
+git clone https://github.com/chaudhario064-ux/AI-Based-Resume-Screening-System.git
+```
 
+### 2. Open Project Directory
+
+```bash
+cd AI-Based-Resume-Screening-System
+```
+
+### 3. Install Dependencies
+
+```bash
 pip install -r requirements.txt
-
 ```
 
-
-
-6\. Run the application:
-
-
+### 4. Run the Application
 
 ```bash
-
 streamlit run app.py
-
 ```
 
+The application will open in your browser.
 
+## Future Enhancements
 
-\## 6. Machine Learning Models
+- Advanced resume ranking algorithms
+- Larger and more diverse training datasets
+- Improved classification performance
+- Support for additional resume formats
+- Database integration
+- Secure candidate data management
+- Cloud deployment
 
+## Conclusion
 
+This project demonstrates the practical application of Python, Machine Learning, NLP and data processing in recruitment automation. It provides an interactive platform for resume evaluation and candidate analysis while offering scope for further development.
 
-The system uses:
+## Author
 
+**Om Lomesh Chaudhari**
 
+B.Tech – Information Technology
 
-\- Naive Bayes Classifier
+Matoshri College of Engineering and Research Centre, Nashik
 
-\- Random Forest Classifier
+**Internship Organization:** Sparkiit EdTech LLP
 
+---
 
-
-The models predict predefined job categories:
-
-
-
-\- Data Analyst
-
-\- Web Developer
-
-\- Machine Learning Engineer
-
-
-
-The evaluation page displays accuracy, classification reports and confusion matrices.
-
-
-
-Note: The current evaluation uses a small educational dataset. Its accuracy should not be treated as real-world model performance.
-
-
-
-\## 7. Project Objective
-
-
-
-To simplify recruitment screening by automating resume parsing, skill matching, candidate classification, suitability scoring and candidate ranking.
-
-
-
-\## 8. Limitations
-
-
-
-\- Skill identification mainly uses keyword matching.
-
-\- Job description similarity uses TF-IDF and cosine similarity.
-
-\- Classification supports predefined job categories.
-
-\- The training and testing dataset is small.
-
-\- Scanned PDFs may require OCR support.
-
-\- Model performance needs validation on larger real-world datasets.
-
-
-
-\## 9. Future Enhancements
-
-
-
-\- Support for DOCX resumes.
-
-\- OCR for scanned PDF resumes.
-
-\- Larger machine learning datasets.
-
-\- Advanced NLP-based resume analysis.
-
-\- Database integration.
-
-\- Improved model evaluation.
-
-
-
-\## 10. Project Outcome
-
-
-
-This project demonstrates the practical application of Python, Machine Learning, Natural Language Processing, Text Classification and Data Processing in an automated recruitment screening system.
-
+*Developed as part of an internship project.*
